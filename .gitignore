@@ -1,0 +1,20 @@
+# 数据（运行时自动下载，不上传）
+data_ecom/
+data_ab/
+*.parquet
+*.csv.gz
+*.zip
+
+# 运行输出
+outputs_agent/
+agent_outputs.zip
+
+# 密钥
+.env
+kaggle.json
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
