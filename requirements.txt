@@ -1,0 +1,8 @@
+duckdb
+pandas
+numpy
+scipy
+kagglehub
+huggingface_hub
+google-genai
+matplotlib
